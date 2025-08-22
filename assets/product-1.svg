@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Aquila Heel</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b0b0b"/>
+      <stop offset="100%" stop-color="#1c1c1c"/>
+    </linearGradient>
+    <pattern id="stripes" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="transparent"/>
+      <rect width="5" height="10" fill="#F7DF1E"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect x="0" y="1120" width="1200" height="80" fill="url(#stripes)" opacity="0.25"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#F7DF1E"
+        font-family="Montserrat, Arial, sans-serif" font-size="120" font-weight="700">Aquila Heel</text>
+</svg>
